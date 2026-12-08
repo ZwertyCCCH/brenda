@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Física - Kinesiología</title>
+    <link rel="stylesheet" href="test.css">
+    <!-- KaTeX CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<!-- KaTeX JS -->
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="timer" id="timerDisplay">01:30:00</div>
+        <div class="header-info">
+            <h1>Evaluación de Física</h1>
+            <p>Alumna: Brenda</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <form id="testForm">
+            <div id="textsContainer"></div>
+            
+            <div class="action-buttons" id="mainButtons">
+                <button type="button" id="evaluateBtn" class="btn-primary">Evaluar Test</button>
+            </div>
+        </form>
+
+        <div id="results" class="results-container" style="display: none;"></div>
+    </main>
+
+    <script src="test.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenedor {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+.encabezado h1 {
+    color: #1e3c72;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.encabezado h2 {
+    color: #2a5298;
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.alumna {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.temario {
+    text-align: left;
+    margin: 24px 0;
+    background: #f4f7fb;
+    padding: 20px 24px;
+    border-radius: 12px;
+}
+
+.temario h3 {
+    color: #1e3c72;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+.temario ul {
+    list-style: none;
+}
+
+.temario li {
+    padding: 6px 0;
+    color: #333;
+    border-bottom: 1px solid #e0e6ef;
+}
+
+.temario li:last-child {
+    border-bottom: none;
+}
+
+.temario li::before {
+    content: "▸ ";
+    color: #2a5298;
+    font-weight: bold;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 14px 36px;
+    background: #2a5298;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.boton:hover {
+    background: #1e3c72;
+    transform: translateY(-2px);
+}
